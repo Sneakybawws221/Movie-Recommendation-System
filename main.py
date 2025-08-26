@@ -9,8 +9,8 @@ from collections import defaultdict
 # Load the movies dataset
 # For this example, I'll use the MovieLens dataset format
 # If you have a different dataset, adjust the column names accordingly
-movies = pd.read_csv(r'C:\Users\Q No-804\Documents\MYPROJECTS\DataScience\Movie_Recommnder\movies.csv')
-ratings = pd.read_csv(r'C:\Users\Q No-804\Documents\MYPROJECTS\DataScience\Movie_Recommnder\ratings.csv')
+movies = pd.read_csv('movies.csv')
+ratings = pd.read_csv('ratings.csv')
 
 print("Movies dataset sample:")
 print(movies.head())
